@@ -20,5 +20,6 @@ This table shows emulators that are currently supported for auto-install and aut
 | FBNeo | Arcade |
 | Redream | Sega Dreamcast, Sega Naomi |
 
+## Caveats
 
 > **Cemu on Windows** does not reliably respect window priorities in fullscreen mode and will conflict with the GRID Launcher pause menu. The recommended workaround on Windows is to run the emulator in windowed mode, GRID Launcher will maximize the window automatically which can then be made borderless with [Borderless Gaming](https://github.com/Codeusa/Borderless-Gaming) - add Cemu as a profile and it will automatically hide the window frame on launch. A thin menubar will remain visible at the top of the Cemu window, but the pause menu will otherwise function correctly to allow easily exiting the emulator (without needing a mouse/keyboard). I am still searching for a proper fullscreen solution but this works fairly well for now. As an alternative you can tell GRID Launcher to ignore the guide button for Cemu in the emulator settings menu.

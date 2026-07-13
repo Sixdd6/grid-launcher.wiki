@@ -13,7 +13,7 @@ Linux support for Windows games requires installing a compatibility tool from th
 
 - Native Windows games use PCGamingWiki to attempt to automatically discover save locations. A Browse button allows manual path additions when automatic lookup fails. Multiple directories/files can be selected from the game details page in Desktop Mode. All configured directories/files are bundled into a single versioned archive per session.
 
-## Save Archive Format
+### Save Archive Format
 
 Native game saves bundle all configured save directories into one archive per game session. The following is an example:
 
